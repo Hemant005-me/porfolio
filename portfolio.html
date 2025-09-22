@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DevOps Developer Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background: #f4f7fa;
+            color: #222;
+        }
+        header {
+            background: #232f3e;
+            color: #fff;
+            padding: 2rem 0 1rem 0;
+            text-align: center;
+        }
+        header img {
+            width: 120px;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            border: 4px solid #fff;
+        }
+        nav {
+            margin-top: 1rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1.2rem;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: #ff9900;
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+            padding: 2rem;
+        }
+        h2 {
+            color: #232f3e;
+            border-bottom: 2px solid #ff9900;
+            padding-bottom: 0.3rem;
+            margin-bottom: 1.2rem;
+        }
+        .skills-list, .tools-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            list-style: none;
+            padding: 0;
+        }
+        .skills-list li, .tools-list li {
+            background: #f0f4f8;
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 1.5rem;
+        }
+        .project-card {
+            background: #f9fafb;
+            border-radius: 8px;
+            box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+            padding: 1.2rem;
+            transition: box-shadow 0.2s;
+        }
+        .project-card:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+        }
+        .project-card h3 {
+            margin-top: 0;
+            color: #ff9900;
+        }
+        .contact-info {
+            margin-top: 1.5rem;
+        }
+        .contact-info a {
+            color: #232f3e;
+            text-decoration: none;
+            margin-right: 1.2rem;
+            font-weight: 500;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 1rem;
+            }
+            .projects {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://avatars.githubusercontent.com/u/9919?s=200&v=4" alt="Profile Photo">
+        <h1>Alex DevOps</h1>
+        <p>DevOps Engineer | Cloud Enthusiast | Automation Expert</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                Hi! I'm Alex, a passionate DevOps Developer with 5+ years of experience in automating infrastructure, CI/CD pipelines, and cloud deployments. I love bridging the gap between development and operations, ensuring smooth, reliable, and scalable software delivery. My expertise spans across AWS, Docker, Kubernetes, Terraform, and more.
+            </p>
+        </section>
+        <section id="skills">
+            <h2>Skills & Tools</h2>
+            <h3>Core Skills</h3>
+            <ul class="skills-list">
+                <li>CI/CD Pipelines</li>
+                <li>Infrastructure as Code</li>
+                <li>Cloud Architecture (AWS, Azure, GCP)</li>
+                <li>Containerization</li>
+                <li>Monitoring & Logging</li>
+                <li>Automation Scripting</li>
+            </ul>
+            <h3>Tools & Technologies</h3>
+            <ul class="tools-list">
+                <li>Docker</li>
+                <li>Kubernetes</li>
+                <li>Terraform</li>
+                <li>Ansible</li>
+                <li>Jenkins</li>
+                <li>GitHub Actions</li>
+                <li>Prometheus</li>
+                <li>Grafana</li>
+                <li>Linux</li>
+                <li>Bash/Python</li>
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <h3>Cloud-Native CI/CD Pipeline</h3>
+                    <p>
+                        Designed and implemented a scalable CI/CD pipeline using Jenkins, Docker, and Kubernetes on AWS. Automated build, test, and deployment processes, reducing release time by 60%.
+                    </p>
+                    <a href="https://github.com/yourusername/cloud-cicd-pipeline" target="_blank">View on GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Infrastructure as Code with Terraform</h3>
+                    <p>
+                        Built reusable Terraform modules for provisioning AWS infrastructure, enabling rapid and consistent environment setup for multiple teams.
+                    </p>
+                    <a href="https://github.com/yourusername/terraform-modules" target="_blank">View on GitHub</a>
+                </div>
+                <div class="project-card">
+                    <h3>Monitoring & Alerting Stack</h3>
+                    <p>
+                        Deployed Prometheus and Grafana for real-time monitoring and alerting of microservices, improving system reliability and reducing incident response time.
+                    </p>
+                    <a href="https://github.com/yourusername/monitoring-stack" target="_blank">View on GitHub</a>
+                </div>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <a href="mailto:alex.devops@example.com">alex.devops@example.com</a>
+                <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+                <a href="https://www.linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+            </div>
+        </section>
+    </div>
+    <footer style="text-align:center; padding:1rem 0; color:#888; background:#f0f4f8; margin-top:2rem;">
+        &copy; 2024 Alex DevOps. All rights reserved.
+    </footer>
+</body>
+</html>
